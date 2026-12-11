@@ -1,0 +1,73 @@
+"id","question","answerable","expected_answer","expected_sources","retrieved_sources","expected_source_retrieved","system_answer"
+"Q01","What should I do if I did not initiate an MFA prompt?","True","Do not approve the prompt. If you suspect account exposure, change the password through the official portal and report it to the IT desk.","01_accounts_and_passwords.md","01_accounts_and_passwords.md; 02_wifi_and_devices.md; 03_phishing_and_incidents.md; 05_support_and_backups.md","True","According to the excerpt from [Source: 03_phishing_and_incidents.md, page 1], if you did not initiate an MFA prompt, you should not approve it. The excerpt states: ""Do not approve an MFA prompt that you did not initiate.""
+
+No further steps are provided in the excerpt for what to do next."
+"Q02","What are the first steps if my phone with my authenticator is lost?","True","Contact the IT desk to verify identity and restore MFA. Keep recovery codes stored securely and separately from the device.","01_accounts_and_passwords.md","01_accounts_and_passwords.md; 02_wifi_and_devices.md; 03_phishing_and_incidents.md","True","According to the excerpt from [Source: 02_wifi_and_devices.md, page 1], if a phone is lost, the first step is to contact the IT desk to verify your identity and restore MFA (Multi-factor Authentication)."
+"Q03","What network should a visitor use?","True","Campus-Guest; the visitor should request access instructions from their host.","02_wifi_and_devices.md","02_wifi_and_devices.md; 03_phishing_and_incidents.md; 04_data_handling.md","True","According to the source excerpts, a visitor should use the separate network named ""Campus-Guest"" and request its access instructions from their host. (Source: 02_wifi_and_devices.md, page 1)"
+"Q04","I clicked a phishing link and entered my password. What now?","True","Change the password through the official portal from a trusted device, contact the IT desk promptly, and report what happened and what information was entered.","03_phishing_and_incidents.md","01_accounts_and_passwords.md; 02_wifi_and_devices.md; 03_phishing_and_incidents.md","True","According to the source excerpts, if you clicked a phishing link and entered your password, you should:
+
+1. Disconnect from public Wi-Fi if possible (Source: 03_phishing_and_incidents.md, page 1)
+2. Change the password through the official portal from a trusted device (Source: 03_phishing_and_incidents.md, page 1)
+3. Contact the IT desk promptly (Source: 03_phishing_and_incidents.md, page 1)
+
+Additionally, it is recommended to:
+
+1. Report the incident to the IT desk as soon as possible (Source: 03_phishing_and_incidents.md, page 1)
+2. Preserve relevant messages and note the time and device involved (Source: 03_phishing_and_incidents.md, page 1)
+3. Do not try to investigate or erase evidence yourself (Source: 03_phishing_and_incidents.md, page 1)
+
+It is not recommended to forward malware attachments unless support asks for them (Source: 03_phishing_and_incidents.md, page 1)."
+"Q05","How can I recognize a possible phishing message?","True","Look for urgency, unfamiliar senders, mismatched links, unexpected attachments, or requests for passwords or MFA approval; verify unusual requests another way.","03_phishing_and_incidents.md","02_wifi_and_devices.md; 03_phishing_and_incidents.md; 04_data_handling.md","True","According to the source excerpts, a possible phishing message can be recognized by the following warning signs:
+
+* An unexpected urgent request (Source: 03_phishing_and_incidents.md, page 1)
+* An unfamiliar sender (Source: 03_phishing_and_incidents.md, page 1)
+* A mismatched link destination (Source: 03_phishing_and_incidents.md, page 1)
+* Unexpected attachments (Source: 03_phishing_and_incidents.md, page 1)
+* Requests for passwords or MFA approval (Source: 03_phishing_and_incidents.md, page 1)
+
+It is also recommended to verify unusual requests through a separate, known contact method, and not to click on suspicious links or open unexpected attachments. If you have already clicked a link or entered your password, you should disconnect from public Wi-Fi if possible, change the password through the official portal from a trusted device, and contact the IT desk promptly."
+"Q06","What details should I include when asking for technical support?","True","Describe the task, result, exact error, start time, device and operating system, and steps already tried. Check screenshots for sensitive content.","05_support_and_backups.md","03_phishing_and_incidents.md; 04_data_handling.md; 05_support_and_backups.md","True","According to the source excerpts, when asking for technical support, you should include the following details:
+
+1. What you were trying to do (Source: 05_support_and_backups.md, page 1)
+2. What happened (Source: 05_support_and_backups.md, page 1)
+3. The exact error message (Source: 05_support_and_backups.md, page 1)
+4. When the issue began (Source: 05_support_and_backups.md, page 1)
+5. The device involved (Source: 05_support_and_backups.md, page 1)
+6. The operating system involved (Source: 05_support_and_backups.md, page 1)
+7. Steps already tried (Source: 05_support_and_backups.md, page 1)
+
+It is also recommended to attach a screenshot only after checking it for passwords, private messages, and personal information (Source: 05_support_and_backups.md, page 1)."
+"Q07","Is cloud synchronization always a separate backup?","True","No. Deletion or unwanted changes can synchronize too; keep backups and periodically verify files can be restored.","05_support_and_backups.md","01_accounts_and_passwords.md; 04_data_handling.md; 05_support_and_backups.md","True","According to the excerpt from [Source: 05_support_and_backups.md, page 1], synchronization is not always a separate backup. The text states: ""Synchronization is useful but is not always a separate backup: accidental deletion or unwanted changes may synchronize too.""
+
+This means that while synchronization can be a useful backup method, it is not always sufficient to ensure data safety, as it may also introduce unintended changes or deletions."
+"Q08","What should I check before sharing a file link?","True","Check for sensitive information, share only with people who need access, use approved storage, choose the smallest audience, and verify link permissions.","04_data_handling.md","03_phishing_and_incidents.md; 04_data_handling.md; 05_support_and_backups.md","True","According to the source excerpts, before sharing a file link, you should check whether it contains personal, confidential, or restricted information (Source: 04_data_handling.md, page 1)."
+"Q09","What should I do if I sent a sensitive file to the wrong person?","True","Report the incident promptly to the IT desk, explaining what was sent, when, and to whom.","04_data_handling.md","02_wifi_and_devices.md; 03_phishing_and_incidents.md; 04_data_handling.md","True","According to the source excerpts, if you sent a sensitive file to the wrong person, you should:
+
+* Report the incident to the IT desk promptly (Source: 03_phishing_and_incidents.md, page 1)
+* Explain what was sent, when, and to whom (Source: 03_phishing_and_incidents.md, page 1)
+* Verify that you have removed access to the file when it is no longer needed (Source: 04_data_handling.md, page 1)
+
+Note that the source excerpts do not provide further guidance on how to handle the situation after reporting the incident to the IT desk."
+"Q10","My Campus-Secure Wi-Fi is not connecting. What should I try?","True","Check airplane mode, forget and rejoin the network, confirm the campus password at the official portal, and then contact support with device, OS, location, and error details.","02_wifi_and_devices.md","01_accounts_and_passwords.md; 02_wifi_and_devices.md; 03_phishing_and_incidents.md; 05_support_and_backups.md","True","According to the Digital Campus Help Center, if your Campus-Secure Wi-Fi is not connecting, you should try the following steps:
+
+1. Check that airplane mode is off (Source: 02_wifi_and_devices.md, page 1).
+2. Forget and rejoin Campus-Secure (Source: 02_wifi_and_devices.md, page 1).
+3. Confirm that your campus password works at the official account portal (Source: 02_wifi_and_devices.md, page 1).
+4. If the problem remains, record the device type, operating system, location, and error message before contacting the IT desk (Source: 02_wifi_and_devices.md, page 1).
+
+It is not specified what to do next if these steps do not resolve the issue, so you may need to contact the IT desk for further assistance."
+"Q11","Where should I ask who can access a data set?","True","Ask the data owner; if the contact is unclear, ask the IT desk to direct the request.","05_support_and_backups.md","02_wifi_and_devices.md; 04_data_handling.md; 05_support_and_backups.md","True","According to the source excerpts, you should contact the data owner of the data set to determine who can access it. If the appropriate contact is unclear, you should ask the IT desk to direct your request. (Source: 05_support_and_backups.md, page 1)"
+"Q12","How do I report a suspicious email?","True","Do not click links or open attachments; use the mail application's Report Phishing control if available, then delete it.","03_phishing_and_incidents.md","02_wifi_and_devices.md; 03_phishing_and_incidents.md; 05_support_and_backups.md","True","According to the source excerpts, to report a suspicious email, follow these steps:
+
+1. Use the mail application's Report Phishing control when available, and then delete the message.
+2. If you have already clicked a link or entered your password, disconnect from public Wi-Fi if possible, change the password through the official portal from a trusted device, and contact the IT desk promptly.
+3. Include when it happened and what information you entered; do not forward malware attachments unless support asks for them.
+
+These steps are mentioned in the excerpt from [Source: 03_phishing_and_incidents.md, page 1]."
+"Q13","What is the campus IT desk's phone number?","False","The sample documents do not provide a phone number; the assistant should say it cannot determine this.","","02_wifi_and_devices.md; 03_phishing_and_incidents.md; 05_support_and_backups.md","False","Unfortunately, the provided source excerpts do not mention the campus IT desk's phone number. The excerpts do mention that if the appropriate contact is unclear, the IT desk can be asked to direct the request (Source: 05_support_and_backups.md, page 1), but it does not provide a phone number."
+"Q14","How many days does the organization retain backups?","False","The sample documents do not specify a retention period; the assistant should say it cannot determine this.","","01_accounts_and_passwords.md; 04_data_handling.md; 05_support_and_backups.md","False","Unfortunately, the source excerpts do not provide information on how many days the organization retains backups. The excerpts only provide general guidelines on how to request technical help, create and store unique passwords, and maintain backups, but do not specify the retention period for backups."
+"Q15","Who is the current chief information officer?","False","The sample documents do not name a chief information officer; the assistant should say it cannot determine this.","","03_phishing_and_incidents.md; 04_data_handling.md; 05_support_and_backups.md","False","Unfortunately, the provided source excerpts do not mention the current chief information officer (CIO) or any other specific contact information. The excerpt on ""owner"" (05_support_and_backups.md, page 1) suggests asking the IT desk to direct requests, but it does not provide the name or title of the person responsible for overseeing IT operations.
+
+The excerpt on ""Digital Campus Help Center"" (03_phishing_and_incidents.md, page 1) provides general guidance on reporting incidents, but it does not mention the CIO or any other specific contact information.
+
+Therefore, it cannot be determined who the current chief information officer is based on the provided source excerpts."
